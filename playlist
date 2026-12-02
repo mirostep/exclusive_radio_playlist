@@ -55,6 +55,8 @@ http://streaming.exclusive.radio/er/greenday/icecast.audio
 http://streaming.exclusive.radio/er/humanleague/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Janet Jackson
 http://streaming.exclusive.radio/er/janetjackson/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Jason Derulo
+http://streaming.exclusive.radio/er/jasonderulo/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",John Lennon
 http://streaming.exclusive.radio/er/lennon/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Kate Bush
