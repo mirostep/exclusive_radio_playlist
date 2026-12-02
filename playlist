@@ -77,6 +77,8 @@ http://streaming.exclusive.radio/er/oasis/icecast.audio
 http://streaming.exclusive.radio/er/petshopboys/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Pink Floyd
 http://streaming.exclusive.radio/er/pinkfloyd/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Pussycat Dolls
+http://streaming.exclusive.radio/er/pussycatdolls/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Ramones
 http://streaming.exclusive.radio/er/ramones/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Rush
