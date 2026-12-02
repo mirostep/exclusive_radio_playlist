@@ -37,7 +37,7 @@ http://streaming.exclusive.radio/er/disco/icecast.audio
 http://streaming.exclusive.radio/er/duranduran/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Electric Light Orchestra
 http://streaming.exclusive.radio/er/elo/icecast.audio
-#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",ELP 
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Emerson Lake Palmer
 http://streaming.exclusive.radio/er/emersonlakepalmer/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Erasure
 http://streaming.exclusive.radio/er/erasure/icecast.audio
