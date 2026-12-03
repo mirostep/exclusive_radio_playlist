@@ -323,7 +323,7 @@ http://streaming.exclusive.radio/er/sting/icecast.audio
 http://streaming.exclusive.radio/er/supertramp/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",t.A.T.u.
 https://stream.pcradio.app/Tatu-med
-#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",T-Rex
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",T. Rex
 http://streaming.exclusive.radio/er/trex/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Take That
 http://streaming.exclusive.radio/er/takethat/icecast.audio
