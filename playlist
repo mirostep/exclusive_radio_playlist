@@ -105,8 +105,14 @@ http://streaming.exclusive.radio/er/thewho/icecast.audio
 http://streaming.exclusive.radio/er/tomjones/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",U2
 http://streaming.exclusive.radio/er/u2/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Van Halen
+http://streaming.exclusive.radio/er/vanhalen/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",WHAM!
+http://streaming.exclusive.radio/er/wham/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Whitesnake
 http://streaming.exclusive.radio/er/whitesnake/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Whitney Houston
+http://streaming.exclusive.radio/er/whitneyhouston/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Yello
 https://stream.pcradio.app/Yello-med
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",YES
