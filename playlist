@@ -119,5 +119,3 @@ https://stream.pcradio.app/Yello-med
 http://streaming.exclusive.radio/er/yes/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Ostatni",Beatles (Beatles Radio)
 http://www.beatlesradio.com:8000/;
-#EXTINF:-1 tvg-logo="" group-title="Ostatni",Live Jam
-http://62.146.229.54:8036/listen.pls?sid=1
