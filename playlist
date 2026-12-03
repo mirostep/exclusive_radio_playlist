@@ -11,6 +11,8 @@ http://streaming.exclusive.radio/er/aerosmith/icecast.audio
 http://streaming.exclusive.radio/er/alicecooper/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Bee Gees
 http://streaming.exclusive.radio/er/beegees/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Billy Eilish
+http://streaming.exclusive.radio/er/billyeilish/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Black Sabbath
 http://streaming.exclusive.radio/er/blacksabbath/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Blondie
