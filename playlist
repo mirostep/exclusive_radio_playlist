@@ -41,6 +41,8 @@ http://streaming.exclusive.radio/er/barrymanilow/icecast.audio
 http://streaming.exclusive.radio/er/barrywhite/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Beastie Boys
 http://streaming.exclusive.radio/er/beastieboys/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Belinda Carlisle
+http://streaming.exclusive.radio/er/belindacarlisle/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Bee Gees
 http://streaming.exclusive.radio/er/beegees/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Billy Eilish
@@ -277,6 +279,8 @@ http://streaming.exclusive.radio/er/petshopboys/icecast.audio
 http://streaming.exclusive.radio/er/philcollins/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Pink Floyd
 http://streaming.exclusive.radio/er/pinkfloyd/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Police
+http://streaming.exclusive.radio/er/police/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Pussycat Dolls
 http://streaming.exclusive.radio/er/pussycatdolls/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Ramones
@@ -295,7 +299,7 @@ http://streaming.exclusive.radio/er/spandauballet/icecast.audio
 http://streaming.exclusive.radio/er/steviewonder/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Sting
 http://streaming.exclusive.radio/er/sting/icecast.audio
-#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",upertramp
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Supertramp
 http://streaming.exclusive.radio/er/supertramp/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",t.A.T.u.
 https://stream.pcradio.app/Tatu-med
@@ -327,6 +331,8 @@ http://streaming.exclusive.radio/er/thewho/icecast.audio
 http://streaming.exclusive.radio/er/tomjones/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",U2
 http://streaming.exclusive.radio/er/u2/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",UB40
+http://streaming.exclusive.radio/er/ub40/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Van Halen
 http://streaming.exclusive.radio/er/vanhalen/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",WHAM!
@@ -339,5 +345,7 @@ http://streaming.exclusive.radio/er/whitneyhouston/icecast.audio
 https://stream.pcradio.app/Yello-med
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",YES
 http://streaming.exclusive.radio/er/yes/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",ZZ Top
+http://streaming.exclusive.radio/er/zztop/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Ostatni",Beatles (Beatles Radio)
 http://www.beatlesradio.com:8000/;
