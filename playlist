@@ -31,16 +31,60 @@ http://streaming.exclusive.radio/er/arethafranklin/icecast.audio
 http://streaming.exclusive.radio/er/arianagrande/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Avicii
 http://streaming.exclusive.radio/er/avicii/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Backstreet Boys
+http://streaming.exclusive.radio/er/backstreetboys/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Barbra Streisand
+http://streaming.exclusive.radio/er/streisand/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Barry Manilow
+http://streaming.exclusive.radio/er/barrymanilow/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Barry White
+http://streaming.exclusive.radio/er/barrywhite/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Beastie Boys
+http://streaming.exclusive.radio/er/beastieboys/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Bee Gees
 http://streaming.exclusive.radio/er/beegees/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Billy Eilish
 http://streaming.exclusive.radio/er/billyeilish/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Billy Idol
+http://streaming.exclusive.radio/er/billyidol/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Billy Joel
+http://streaming.exclusive.radio/er/billyjoel/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Bing Crosby
+http://streaming.exclusive.radio/er/bingcrosby/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Black Sabbath
 http://streaming.exclusive.radio/er/blacksabbath/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Blondie
 http://streaming.exclusive.radio/er/blondie/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Blur
 http://streaming.exclusive.radio/er/blur/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Bo Diddley
+http://streaming.exclusive.radio/er/bodiddley/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Bob Dylan
+http://streaming.exclusive.radio/er/bobdylan/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Bob Marley
+http://streaming.exclusive.radio/er/bobmarley/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Bob Seger
+http://streaming.exclusive.radio/er/bobseger/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Bon Jovi
+http://streaming.exclusive.radio/er/bonjovi/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Booker T & The MG's
+http://streaming.exclusive.radio/er/bookert/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Boston
+http://streaming.exclusive.radio/er/boston/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Britney Spears
+http://streaming.exclusive.radio/er/britney/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Bruce Springsteen
+http://streaming.exclusive.radio/er/springsteen/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Bruno Mars
+http://streaming.exclusive.radio/er/brunomars/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Bryan Adams
+http://streaming.exclusive.radio/er/bryanadams/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Bryan Ferry
+http://streaming.exclusive.radio/er/bryanferry/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Buddy Guy
+http://streaming.exclusive.radio/er/buddyguy/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Buddy Holly
+http://streaming.exclusive.radio/er/buddyholly/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Cher
 http://streaming.exclusive.radio/er/cher/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Daft Punk
