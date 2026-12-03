@@ -31,8 +31,6 @@ http://streaming.exclusive.radio/er/deeppurple/icecast.audio
 http://streaming.exclusive.radio/er/defleppard/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Depeche Mode
 http://streaming.exclusive.radio/er/depechemode/icecast.audio
-#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Disco
-http://streaming.exclusive.radio/er/disco/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Duran Duran
 http://streaming.exclusive.radio/er/duranduran/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Electric Light Orchestra
