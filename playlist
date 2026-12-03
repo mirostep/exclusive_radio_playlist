@@ -47,14 +47,30 @@ http://streaming.exclusive.radio/er/fleetwoodmac/icecast.audio
 http://streaming.exclusive.radio/er/genesis/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",George Harrison
 http://streaming.exclusive.radio/er/georgeharrison/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",George Michael
+http://streaming.exclusive.radio/er/georgemichael/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Green Day
 http://streaming.exclusive.radio/er/greenday/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Human League
 http://streaming.exclusive.radio/er/humanleague/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Imagine Dragons
+http://streaming.exclusive.radio/er/imaginedragons/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",INXS
+http://streaming.exclusive.radio/er/INXS/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Iron Maiden
+http://streaming.exclusive.radio/er/ironmaiden/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Janet Jackson
 http://streaming.exclusive.radio/er/janetjackson/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Jason Derulo
 http://streaming.exclusive.radio/er/jasonderulo/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Jefferson Airplane
+http://streaming.exclusive.radio/er/jeffersonairplane/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Jennifer Lopez
+http://streaming.exclusive.radio/er/jenniferlopez/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Jerry Lee Lewis
+http://streaming.exclusive.radio/er/jerryleelewis/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Jethro Tull
+http://streaming.exclusive.radio/er/jethrotull/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",John Lennon
 http://streaming.exclusive.radio/er/lennon/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Kate Bush
@@ -77,8 +93,12 @@ http://streaming.exclusive.radio/er/michaeljackson/icecast.audio
 http://streaming.exclusive.radio/er/neworder/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Oasis
 http://streaming.exclusive.radio/er/oasis/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Paul McCartney
+http://streaming.exclusive.radio/er/paulmccartney/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Pet Shop Boys
 http://streaming.exclusive.radio/er/petshopboys/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Phil Collins
+http://streaming.exclusive.radio/er/philcollins/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Pink Floyd
 http://streaming.exclusive.radio/er/pinkfloyd/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Pussycat Dolls
