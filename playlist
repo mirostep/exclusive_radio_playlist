@@ -137,10 +137,36 @@ http://streaming.exclusive.radio/er/deeppurple/icecast.audio
 http://streaming.exclusive.radio/er/defleppard/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Depeche Mode
 http://streaming.exclusive.radio/er/depechemode/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Diana Krall
+http://streaming.exclusive.radio/er/dianakrall/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Diana Ross
+http://streaming.exclusive.radio/er/dianaross/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Dionne Warwick
+http://streaming.exclusive.radio/er/dionnewarwick/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Dire Straits
+http://streaming.exclusive.radio/er/direstraits/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Dolly Parton
+http://streaming.exclusive.radio/er/dollyparton/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Donna Summer
+http://streaming.exclusive.radio/er/donnasummer/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Dr Hook
+http://streaming.exclusive.radio/er/drhook/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Dr Dre
+http://streaming.exclusive.radio/er/drdre/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Drake
+http://streaming.exclusive.radio/er/drake/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Dua Lipa
+http://streaming.exclusive.radio/er/dualipa/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Duke Ellington
+http://streaming.exclusive.radio/er/dukeellington/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Duran Duran
 http://streaming.exclusive.radio/er/duranduran/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Eagles
 http://streaming.exclusive.radio/er/eagles/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Ed Sheeran
+http://streaming.exclusive.radio/er/edsheeran/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Ella Fitzgerald
+http://streaming.exclusive.radio/er/ellafitzgerald/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Electric Light Orchestra
 http://streaming.exclusive.radio/er/elo/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Elton John
@@ -153,6 +179,10 @@ http://streaming.exclusive.radio/er/emersonlakepalmer/icecast.audio
 http://streaming.exclusive.radio/er/eminem/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Erasure
 http://streaming.exclusive.radio/er/erasure/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Eric Clapton
+http://streaming.exclusive.radio/er/ericclapton/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Etta James
+http://streaming.exclusive.radio/er/ettajames/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Eurythmics
 http://streaming.exclusive.radio/er/eurythmics/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Fleetwood Mac
@@ -179,6 +209,18 @@ http://streaming.exclusive.radio/er/imaginedragons/icecast.audio
 http://streaming.exclusive.radio/er/INXS/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Iron Maiden
 http://streaming.exclusive.radio/er/ironmaiden/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",J J Cale
+http://streaming.exclusive.radio/er/jjcale/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Jack Johnson
+http://streaming.exclusive.radio/er/jackjohnson/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Jackson Browne
+http://streaming.exclusive.radio/er/jacksonbrowne/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",James Blunt
+http://streaming.exclusive.radio/er/jamesblunt/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",James Brown
+http://streaming.exclusive.radio/er/jamesbrown/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",James Taylor
+http://streaming.exclusive.radio/er/jamestaylor/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Janet Jackson
 http://streaming.exclusive.radio/er/janetjackson/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Jason Derulo
@@ -191,6 +233,20 @@ http://streaming.exclusive.radio/er/jenniferlopez/icecast.audio
 http://streaming.exclusive.radio/er/jerryleelewis/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Jethro Tull
 http://streaming.exclusive.radio/er/jethrotull/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Jim Reeves
+http://streaming.exclusive.radio/er/jimreeves/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Jimi Hendrix
+http://streaming.exclusive.radio/er/hendrix/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Joan Baez
+http://streaming.exclusive.radio/er/joanbaez/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Joan Jett
+http://streaming.exclusive.radio/er/joanjett/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Joe Bonamassa
+http://streaming.exclusive.radio/er/joebonamassa/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Joe Satriani
+http://streaming.exclusive.radio/er/joesatriani/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",John Denver
+http://streaming.exclusive.radio/er/johndenver/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",John Lennon
 http://streaming.exclusive.radio/er/lennon/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Kate Bush
@@ -227,14 +283,40 @@ http://streaming.exclusive.radio/er/pussycatdolls/icecast.audio
 http://streaming.exclusive.radio/er/ramones/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Rush
 http://streaming.exclusive.radio/er/rush/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Queen
+http://streaming.exclusive.radio/er/queen/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Rolling Stones
+http://streaming.exclusive.radio/er/rollingstones/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Shakira
+http://streaming.exclusive.radio/er/shakira/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Spandau Ballet
 http://streaming.exclusive.radio/er/spandauballet/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Stevie Wonder
+http://streaming.exclusive.radio/er/steviewonder/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Sting
+http://streaming.exclusive.radio/er/sting/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",upertramp
+http://streaming.exclusive.radio/er/supertramp/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",t.A.T.u.
 https://stream.pcradio.app/Tatu-med
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Taylor Swift
+http://streaming.exclusive.radio/er/taylorswift/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Tears For Fears
 http://streaming.exclusive.radio/er/tearsforfears/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",The 1975
+http://streaming.exclusive.radio/er/the1975/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",The B-52s
+http://streaming.exclusive.radio/er/theb52s/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",The Band
+http://streaming.exclusive.radio/er/theband/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",The Beach Boys
+http://streaming.exclusive.radio/er/beachboys/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",The Beatles
 http://streaming.exclusive.radio/er/beatles/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",The Byrds
+http://streaming.exclusive.radio/er/thebyrds/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",The Carpenters
+http://streaming.exclusive.radio/er/carpenters/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",The Cure
 http://streaming.exclusive.radio/er/thecure/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",The Police
