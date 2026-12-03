@@ -117,6 +117,9 @@ https://streams.80s80s.de/christmas/mp3-192/streams.80s80s.de/
 #EXTINF:-1 tvg-logo="https://agginfo.quantumcast.cloud/m/rc/branding/1ea51088-c836-4c6e-a3b3-17e2456a08b6/80s80s_yachtRock_600x600.png" group-title="80s80s",80s80s Yacht Rock
 https://streams.80s80s.de/yachtrock/mp3-192/streams.80s80s.de/
 
+#EXTINF:-1 tvg-logo="https://agginfo.quantumcast.cloud/m/rc/branding/7deecc18-5ee7-418a-9b33-1428c7b3c39a/80s80s_italoMix_600x600.png" group-title="80s80s",80s80s Italo Disco In The Mix
+https://streams.80s80s.de/italodiscomix/mp3-192/streams.80s80s.de/
+
 #EXTINF:-1 group-title="Starbox",Starbox Rock
 https://drive.uber.radio/uber-app/starboxrock/icecast.audio
 
@@ -167,6 +170,3 @@ https://streaming.exclusive.radio/er-app/beachparty/icecast.audio
 
 #EXTINF:-1 group-title="Exclusive Special",Exclusive Rock 'n' Roll Party
 https://streaming.exclusive.radio/er-app/rocknrollparty/icecast.audio
-
-#EXTINF:-1 tvg-logo="https://agginfo.quantumcast.cloud/m/rc/branding/7deecc18-5ee7-418a-9b33-1428c7b3c39a/80s80s_italoMix_600x600.png" group-title="80s80s",80s80s Italo Disco In The Mix
-https://streams.80s80s.de/italodiscomix/mp3-192/streams.80s80s.de/
