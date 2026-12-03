@@ -5,10 +5,32 @@ http://streaming.exclusive.radio/er/aha/icecast.audio
 http://streaming.exclusive.radio/er/abba/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",AC/DC
 http://streaming.exclusive.radio/er/acdc/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Adam Lambert
+http://streaming.exclusive.radio/er/adamlambert/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Adele
+http://streaming.exclusive.radio/er/adele/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Aerosmith
 http://streaming.exclusive.radio/er/aerosmith/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Alice Cooper
 http://streaming.exclusive.radio/er/alicecooper/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Alison Moyet
+http://streaming.exclusive.radio/er/alisonmoyet/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",America
+http://streaming.exclusive.radio/er/america/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Amy Winehouse
+http://streaming.exclusive.radio/er/amywinehouse/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Andrea Bocelli
+http://streaming.exclusive.radio/er/andreabocelli/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Andy Williams
+http://streaming.exclusive.radio/er/andywilliams/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Annie Lennox
+http://streaming.exclusive.radio/er/annielennox/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Aretha Franklin
+http://streaming.exclusive.radio/er/arethafranklin/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Ariana Grande
+http://streaming.exclusive.radio/er/arianagrande/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Avicii
+http://streaming.exclusive.radio/er/avicii/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Bee Gees
 http://streaming.exclusive.radio/er/beegees/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Billy Eilish
@@ -33,16 +55,30 @@ http://streaming.exclusive.radio/er/defleppard/icecast.audio
 http://streaming.exclusive.radio/er/depechemode/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Duran Duran
 http://streaming.exclusive.radio/er/duranduran/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Eagles
+http://streaming.exclusive.radio/er/eagles/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Electric Light Orchestra
 http://streaming.exclusive.radio/er/elo/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Elton John
+http://streaming.exclusive.radio/er/eltonjohn/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Elvis Presley
+http://streaming.exclusive.radio/er/elvispresley/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Emerson Lake Palmer
 http://streaming.exclusive.radio/er/emersonlakepalmer/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Eminem
+http://streaming.exclusive.radio/er/eminem/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Erasure
 http://streaming.exclusive.radio/er/erasure/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Eurythmics
 http://streaming.exclusive.radio/er/eurythmics/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Fleetwood Mac
 http://streaming.exclusive.radio/er/fleetwoodmac/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Foo Fighters
+http://streaming.exclusive.radio/er/foofighters/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Foreigner
+http://streaming.exclusive.radio/er/foreigner/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Frank Sinatra
+http://streaming.exclusive.radio/er/franksinatra/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Genesis
 http://streaming.exclusive.radio/er/genesis/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",George Harrison
