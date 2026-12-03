@@ -323,6 +323,8 @@ http://streaming.exclusive.radio/er/thebyrds/icecast.audio
 http://streaming.exclusive.radio/er/carpenters/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",The Cure
 http://streaming.exclusive.radio/er/thecure/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",The Kinks
+https://streaming.exclusive.radio/er-app/thekinks/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",The Police
 http://streaming.exclusive.radio/er/police/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",The Who
