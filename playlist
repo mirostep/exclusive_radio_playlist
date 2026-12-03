@@ -275,6 +275,8 @@ http://streaming.exclusive.radio/er/madonna/icecast.audio
 http://streaming.exclusive.radio/er/meatloaf/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Metallica
 http://streaming.exclusive.radio/er/metallica/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Mike Oldfield
+http://streaming.exclusive.radio/er/mikeoldfield/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Mike & The Mechanics
 http://streaming.exclusive.radio/er/mikeandthemechanics/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Michael Jackson
@@ -313,6 +315,8 @@ http://streaming.exclusive.radio/er/rollingstones/icecast.audio
 http://streaming.exclusive.radio/er/sade/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Scorpions
 http://streaming.exclusive.radio/er/scorpions/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Simple Minds
+http://streaming.exclusive.radio/er/simpleminds/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Simply Red
 http://streaming.exclusive.radio/er/simplyred/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Shakira
