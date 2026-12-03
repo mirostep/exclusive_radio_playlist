@@ -207,6 +207,8 @@ http://streaming.exclusive.radio/er/georgemichael/icecast.audio
 http://streaming.exclusive.radio/er/greenday/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Guns N Roses
 http://streaming.exclusive.radio/er/gunsnroses/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Heart
+http://streaming.exclusive.radio/er/heart/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Human League
 http://streaming.exclusive.radio/er/humanleague/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Imagine Dragons
