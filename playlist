@@ -113,9 +113,5 @@ https://stream.pcradio.app/Yello-med
 http://streaming.exclusive.radio/er/yes/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Ostatni",Beatles (Beatles Radio)
 http://www.beatlesradio.com:8000/;
-#EXTINF:-1 tvg-logo="" group-title="Ostatni",Michael Jackson (80s80s)
-https://streams.80s80s.de/mj/mp3-192/streams.80s80s.de/
-#EXTINF:-1 tvg-logo="" group-title="Ostatni",Depeche Mode (80s80s)
-https://streams.80s80s.de/dm/mp3-192/streams.80s80s.de/
 #EXTINF:-1 tvg-logo="" group-title="Ostatni",Live Jam
 http://62.146.229.54:8036/listen.pls?sid=1
