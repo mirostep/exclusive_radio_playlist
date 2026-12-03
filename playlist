@@ -85,8 +85,48 @@ http://streaming.exclusive.radio/er/bryanferry/icecast.audio
 http://streaming.exclusive.radio/er/buddyguy/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Buddy Holly
 http://streaming.exclusive.radio/er/buddyholly/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Calvin Harris
+http://streaming.exclusive.radio/er/calvinharris/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Camila Cabello
+http://streaming.exclusive.radio/er/camilacabello/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Cardi B
+http://streaming.exclusive.radio/er/cardib/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Carly Simon
+http://streaming.exclusive.radio/er/carlysimon/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Carole King
+http://streaming.exclusive.radio/er/caroleking/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Cat Stevens
+http://streaming.exclusive.radio/er/catstevens/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Celine Dion
+http://streaming.exclusive.radio/er/celinedion/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Charley Pride
+http://streaming.exclusive.radio/er/charleypride/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Charlie Parker
+http://streaming.exclusive.radio/er/charlieparker/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Cher
 http://streaming.exclusive.radio/er/cher/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Chic
+http://streaming.exclusive.radio/er/chic/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Chicago
+http://streaming.exclusive.radio/er/chicago/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Chris Rea
+http://streaming.exclusive.radio/er/chrisrea/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Chuck Berry
+http://streaming.exclusive.radio/er/chuckberry/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Cliff Richard
+http://streaming.exclusive.radio/er/cliffrichard/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Coldplay
+http://streaming.exclusive.radio/er/coldplay/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Count Basie
+http://streaming.exclusive.radio/er/countbasie/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Creedence Clearwater Revival
+http://streaming.exclusive.radio/er/creedence/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Crosby Stills Nash & Young
+http://streaming.exclusive.radio/er/csny/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Crowded House
+http://streaming.exclusive.radio/er/crowdedhouse/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Curtis Mayfield
+http://streaming.exclusive.radio/er/curtismayfield/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Daft Punk
 http://streaming.exclusive.radio/er/daftpunk/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",David Bowie
