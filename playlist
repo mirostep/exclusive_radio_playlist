@@ -97,6 +97,8 @@ http://streaming.exclusive.radio/er/cardib/icecast.audio
 http://streaming.exclusive.radio/er/carlysimon/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Carole King
 http://streaming.exclusive.radio/er/caroleking/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Carpenters
+http://streaming.exclusive.radio/er/carpenters/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Cat Stevens
 http://streaming.exclusive.radio/er/catstevens/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Celine Dion
@@ -265,6 +267,10 @@ http://streaming.exclusive.radio/er/ledzeppelin/icecast.audio
 http://streaming.exclusive.radio/er/madonna/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Meat Loaf
 http://streaming.exclusive.radio/er/meatloaf/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Metallica
+http://streaming.exclusive.radio/er/metallica/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Mike & The Mechanics
+http://streaming.exclusive.radio/er/mikeandthemechanics/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Michael Jackson
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Motorhead
 http://streaming.exclusive.radio/er/motorhead/icecast.audio
@@ -273,6 +279,8 @@ http://streaming.exclusive.radio/er/michaeljackson/icecast.audio
 http://streaming.exclusive.radio/er/neworder/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Oasis
 http://streaming.exclusive.radio/er/oasis/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Orchestral Manoeuvres in the Dark
+http://streaming.exclusive.radio/er/omd/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Paul McCartney
 http://streaming.exclusive.radio/er/paulmccartney/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Pet Shop Boys
@@ -295,10 +303,18 @@ http://streaming.exclusive.radio/er/rush/icecast.audio
 http://streaming.exclusive.radio/er/queen/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Rolling Stones
 http://streaming.exclusive.radio/er/rollingstones/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Sade
+http://streaming.exclusive.radio/er/sade/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Simply Red
+http://streaming.exclusive.radio/er/simplyred/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Shakira
 http://streaming.exclusive.radio/er/shakira/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Slade
+http://streaming.exclusive.radio/er/slade/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Spandau Ballet
 http://streaming.exclusive.radio/er/spandauballet/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Status Quo
+http://streaming.exclusive.radio/er/statusquo/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Stevie Wonder
 http://streaming.exclusive.radio/er/steviewonder/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Sting
@@ -307,10 +323,16 @@ http://streaming.exclusive.radio/er/sting/icecast.audio
 http://streaming.exclusive.radio/er/supertramp/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",t.A.T.u.
 https://stream.pcradio.app/Tatu-med
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",T-Rex
+http://streaming.exclusive.radio/er/trex/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Take That
+http://streaming.exclusive.radio/er/takethat/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Taylor Swift
 http://streaming.exclusive.radio/er/taylorswift/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Tears For Fears
 http://streaming.exclusive.radio/er/tearsforfears/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Tina Turner
+http://streaming.exclusive.radio/er/tinaturner/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",The 1975
 http://streaming.exclusive.radio/er/the1975/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",The B-52s
