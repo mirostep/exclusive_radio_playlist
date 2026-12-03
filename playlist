@@ -205,6 +205,8 @@ http://streaming.exclusive.radio/er/georgeharrison/icecast.audio
 http://streaming.exclusive.radio/er/georgemichael/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Green Day
 http://streaming.exclusive.radio/er/greenday/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Guns N Roses
+http://streaming.exclusive.radio/er/gunsnroses/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Human League
 http://streaming.exclusive.radio/er/humanleague/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Imagine Dragons
@@ -263,6 +265,8 @@ http://streaming.exclusive.radio/er/kraftwerk/icecast.audio
 http://streaming.exclusive.radio/er/kylie/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Led Zeppelin
 http://streaming.exclusive.radio/er/ledzeppelin/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Madness
+http://streaming.exclusive.radio/er/madness/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Madonna
 http://streaming.exclusive.radio/er/madonna/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Meat Loaf
@@ -305,6 +309,8 @@ http://streaming.exclusive.radio/er/queen/icecast.audio
 http://streaming.exclusive.radio/er/rollingstones/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Sade
 http://streaming.exclusive.radio/er/sade/icecast.audio
+#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Scorpions
+http://streaming.exclusive.radio/er/scorpions/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Simply Red
 http://streaming.exclusive.radio/er/simplyred/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Shakira
