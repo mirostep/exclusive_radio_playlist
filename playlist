@@ -17,8 +17,6 @@ http://streaming.exclusive.radio/er/blacksabbath/icecast.audio
 http://streaming.exclusive.radio/er/blondie/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Blur
 http://streaming.exclusive.radio/er/blur/icecast.audio
-#EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Café del Mar (Ibiza Chillout Music)
-https://streams.radio.co/se1a320b47/listen
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Cher
 http://streaming.exclusive.radio/er/cher/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",Daft Punk
