@@ -156,7 +156,7 @@ https://live.mystreaming.net/uber/rtwpunk/playlist.m3u8
 #EXTINF:-1 group-title="Rock The World",Heavy Metal
 https://live.mystreaming.net/uber/rtwheavymetal/playlist.m3u8
 
-#EXTINF:-1 group-title="Easy",Easy Rock
+#EXTINF:-1 tvg-logo="https://you.radio/cdn-cgi/image/width=300,quality=75,format=auto/https://manager.uber.radio/static/uploads/station/f94c2ea4-2fd6-467c-a723-993fca96e7de.png" group-title="Easy",Easy Rock
 https://live.mystreaming.net/uber/easyrock/playlist.m3u8
 
 #EXTINF:-1 group-title="Rock The World",Classic Rock
