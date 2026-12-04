@@ -162,7 +162,7 @@ https://live.mystreaming.net/uber/easyrock/playlist.m3u8
 #EXTINF:-1 group-title="Rock The World",Classic Rock
 https://live.mystreaming.net/uber/rtwclassics/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://manager.uber.radio/static/uploads/station/4aa5da9e-eddc-48ec-ba31-fff9acfbc5a5.png" group-title="Rock The World",Prog Rock
+#EXTINF:-1 tvg-logo="https://manager.uber.radio/static/uploads/station/3567264c-6c72-4140-a653-f4e5ce381328.png" group-title="Rock The World",Prog Rock
 https://live.mystreaming.net/uber/rtwprog/playlist.m3u8
 
 #EXTINF:-1 group-title="Rock The World",Stadium Rock
