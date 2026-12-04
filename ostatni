@@ -120,7 +120,7 @@ https://streams.80s80s.de/yachtrock/mp3-192/streams.80s80s.de/
 #EXTINF:-1 tvg-logo="https://agginfo.quantumcast.cloud/m/rc/branding/7deecc18-5ee7-418a-9b33-1428c7b3c39a/80s80s_italoMix_600x600.png" group-title="80s80s",80s80s Italo Disco In The Mix
 https://streams.80s80s.de/italodiscomix/mp3-192/streams.80s80s.de/
 
-#EXTINF:-1 group-title="Starbox",Starbox Rock
+#EXTINF:-1 group-title="Starbox",Rock
 https://drive.uber.radio/uber-app/starboxrock/icecast.audio
 
 #EXTINF:-1 group-title="Starbox",Soft Rock
@@ -132,10 +132,10 @@ https://drive.uber.radio/uber-app/starboxblues/icecast.audio
 #EXTINF:-1 group-title="Starbox",Country
 https://drive.uber.radio/uber-app/starboxcountry/icecast.audio
 
-#EXTINF:-1 group-title="Starbox",SReggae
+#EXTINF:-1 group-title="Starbox",Reggae
 https://drive.uber.radio/uber-app/starboxreggae/icecast.audio
 
-#EXTINF:-1 group-title="Starbox",Starbox Easy
+#EXTINF:-1 group-title="Starbox",Easy
 https://drive.uber.radio/uber-app/starboxeasy/icecast.audio
 
 #EXTINF:-1 group-title="Exclusive Special",Disco
