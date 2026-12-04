@@ -141,5 +141,14 @@ https://drive.uber.radio/uber-app/starboxeasy/icecast.audio
 #EXTINF:-1 group-title="Exclusive Special",Exclusive Disco
 https://streaming.exclusive.radio/er-app/disco/icecast.audio
 
+https://live.mystreaming.net/uber/sportifyhardrock/playlist.m3u8
 #EXTINF:-1 group-title="Exclusive Special",Exclusive Rock 'n' Roll Party
+
+#EXTINF:-1 group-title="Sportify",Hard Rock
 https://streaming.exclusive.radio/er-app/rocknrollparty/icecast.audio
+
+#EXTINF:-1 group-title="Rock The World",Alt Rock
+https://live.mystreaming.net/uber/rtwalt/playlist.m3u8
+
+#EXTINF:-1 group-title="Rock The World",Punk Rock
+https://live.mystreaming.net/uber/rtwpunk/playlist.m3u8
