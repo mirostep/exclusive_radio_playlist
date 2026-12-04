@@ -389,5 +389,3 @@ https://stream.pcradio.app/Yello-med
 http://streaming.exclusive.radio/er/yes/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="Exclusive Radio",ZZ Top
 http://streaming.exclusive.radio/er/zztop/icecast.audio
-#EXTINF:-1 tvg-logo="" group-title="Ostatni",Beatles (Beatles Radio)
-http://www.beatlesradio.com:8000/;
