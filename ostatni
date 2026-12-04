@@ -167,3 +167,6 @@ https://live.mystreaming.net/uber/rtwprog/playlist.m3u8
 
 #EXTINF:-1 group-title="Rock The World",Stadium Rock
 https://live.mystreaming.net/uber/rtwstadium/playlist.m3u8
+
+#EXTINF:-1 group-title="The Best Of",Christmas Hits
+https://live.mystreaming.net/er/christmaspop/playlist.m3u8
