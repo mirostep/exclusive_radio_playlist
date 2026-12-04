@@ -123,29 +123,29 @@ https://streams.80s80s.de/italodiscomix/mp3-192/streams.80s80s.de/
 #EXTINF:-1 group-title="Starbox",Starbox Rock
 https://drive.uber.radio/uber-app/starboxrock/icecast.audio
 
-#EXTINF:-1 group-title="Starbox",Starbox Soft Rock
+#EXTINF:-1 group-title="Starbox",Soft Rock
 https://drive.uber.radio/uber-app/starboxsoftrock/icecast.audio
 
-#EXTINF:-1 group-title="Starbox",Starbox Blues
+#EXTINF:-1 group-title="Starbox",Blues
 https://drive.uber.radio/uber-app/starboxblues/icecast.audio
 
-#EXTINF:-1 group-title="Starbox",Starbox Country
+#EXTINF:-1 group-title="Starbox",Country
 https://drive.uber.radio/uber-app/starboxcountry/icecast.audio
 
-#EXTINF:-1 group-title="Starbox",Starbox Reggae
+#EXTINF:-1 group-title="Starbox",SReggae
 https://drive.uber.radio/uber-app/starboxreggae/icecast.audio
 
 #EXTINF:-1 group-title="Starbox",Starbox Easy
 https://drive.uber.radio/uber-app/starboxeasy/icecast.audio
 
-#EXTINF:-1 group-title="Exclusive Special",Exclusive Disco
+#EXTINF:-1 group-title="Exclusive Special",Disco
 https://streaming.exclusive.radio/er-app/disco/icecast.audio
 
-https://live.mystreaming.net/uber/sportifyhardrock/playlist.m3u8
-#EXTINF:-1 group-title="Exclusive Special",Exclusive Rock 'n' Roll Party
+#EXTINF:-1 group-title="Exclusive Special",Rock 'n' Roll Party
+https://streaming.exclusive.radio/er-app/rocknrollparty/icecast.audio
 
 #EXTINF:-1 group-title="Sportify",Hard Rock
-https://streaming.exclusive.radio/er-app/rocknrollparty/icecast.audio
+https://live.mystreaming.net/uber/sportifyhardrock/playlist.m3u8
 
 #EXTINF:-1 group-title="Rock The World",Alt Rock
 https://live.mystreaming.net/uber/rtwalt/playlist.m3u8
@@ -161,3 +161,9 @@ https://live.mystreaming.net/uber/easyrock/playlist.m3u8
 
 #EXTINF:-1 group-title="Rock The World",Classic Rock
 https://live.mystreaming.net/uber/rtwclassics/playlist.m3u8
+
+#EXTINF:-1 group-title="Rock The World",Prog Rock
+https://live.mystreaming.net/uber/rtwprog/playlist.m3u8
+
+#EXTINF:-1 group-title="Rock The World",Stadium Rock
+https://live.mystreaming.net/uber/rtwstadium/playlist.m3u8
