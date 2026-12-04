@@ -152,3 +152,12 @@ https://live.mystreaming.net/uber/rtwalt/playlist.m3u8
 
 #EXTINF:-1 group-title="Rock The World",Punk Rock
 https://live.mystreaming.net/uber/rtwpunk/playlist.m3u8
+
+#EXTINF:-1 group-title="Rock The World",Heavy Metal
+https://live.mystreaming.net/uber/rtwheavymetal/playlist.m3u8
+
+#EXTINF:-1 group-title="Easy",Easy Rock
+https://live.mystreaming.net/uber/easyrock/playlist.m3u8
+
+#EXTINF:-1 group-title="Rock The World",Classic Rock
+https://live.mystreaming.net/uber/rtwclassics/playlist.m3u8
