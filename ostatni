@@ -153,16 +153,16 @@ https://live.mystreaming.net/uber/sportifyhardrock/playlist.m3u8
 #EXTINF:-1 group-title="Rock The World",Alt Rock
 https://live.mystreaming.net/uber/rtwalt/playlist.m3u8
 
-#EXTINF:-1 group-title="Rock The World",Punk Rock
+#EXTINF:-1 tvg-logo="https://manager.uber.radio/static/uploads/station/30a2ff50-ec5b-49c4-926f-57e65fa81c89.png" group-title="Rock The World",Punk Rock
 https://live.mystreaming.net/uber/rtwpunk/playlist.m3u8
 
-#EXTINF:-1 group-title="Rock The World",Heavy Metal
+#EXTINF:-1 tvg-logo="https://manager.uber.radio/static/uploads/station/4e50b05d-f312-4a84-8144-2b19389e4e40.png" group-title="Rock The World",Heavy Metal
 https://live.mystreaming.net/uber/rtwheavymetal/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://manager.uber.radio/static/uploads/station/f94c2ea4-2fd6-467c-a723-993fca96e7de.png" group-title="Easy",Easy Rock
 https://live.mystreaming.net/uber/easyrock/playlist.m3u8
 
-#EXTINF:-1 group-title="Rock The World",Classic Rock
+#EXTINF:-1 tvg-logo="https://manager.uber.radio/static/uploads/station/9df77c6f-f5c4-4d48-82af-106399e2956c.png" group-title="Rock The World",Classic Rock
 https://live.mystreaming.net/uber/rtwclassics/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://manager.uber.radio/static/uploads/station/3567264c-6c72-4140-a653-f4e5ce381328.png" group-title="Rock The World",Prog Rock
