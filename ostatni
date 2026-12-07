@@ -168,8 +168,8 @@ https://live.mystreaming.net/uber/rtwclassics/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://manager.uber.radio/static/uploads/station/3567264c-6c72-4140-a653-f4e5ce381328.png" group-title="Rock The World",Prog Rock
 https://live.mystreaming.net/uber/rtwprog/playlist.m3u8
 
-#EXTINF:-1 group-title="Rock The World",Stadium Rock
+#EXTINF:-1 tvg-logo="https://manager.uber.radio/static/uploads/station/631219ef-fe34-45de-9b7e-c1880d9a04cc.png" group-title="Rock The World",Stadium Rock
 https://live.mystreaming.net/uber/rtwstadium/playlist.m3u8
 
-#EXTINF:-1 group-title="The Best Of",Christmas Hits
+#EXTINF:-1 tvg-logo="https://manager.uber.radio/static/uploads/station/bb9dca37-d54f-4b62-aa9f-fe8d2d96cf57.png" group-title="The Best Of",Christmas Hits
 https://live.mystreaming.net/er/christmaspop/playlist.m3u8
