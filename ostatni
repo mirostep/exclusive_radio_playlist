@@ -144,13 +144,13 @@ https://drive.uber.radio/uber-app/starboxeasy/icecast.audio
 #EXTINF:-1 group-title="Exclusive Special",Disco
 https://streaming.exclusive.radio/er-app/disco/icecast.audio
 
-#EXTINF:-1 group-title="Exclusive Special",Rock 'n' Roll Party
+#EXTINF:-1 https://manager.uber.radio/static/uploads/station/ab1e3581-7740-4276-85c9-17073b5d1f36.png" group-title="Exclusive Special",Rock N Roll
 https://streaming.exclusive.radio/er-app/rocknrollparty/icecast.audio
 
-#EXTINF:-1 group-title="Sportify",Hard Rock
+#EXTINF:-1 https://manager.uber.radio/static/uploads/station/87566e50-18d0-4634-aa61-78f240193aa1.png" group-title="Sportify",Hard Rock
 https://live.mystreaming.net/uber/sportifyhardrock/playlist.m3u8
 
-#EXTINF:-1 group-title="Rock The World",Alt Rock
+#EXTINF:-1 tvg-logo="https://manager.uber.radio/static/uploads/station/4aa5da9e-eddc-48ec-ba31-fff9acfbc5a5.png" group-title="Rock The World",Alt Rock
 https://live.mystreaming.net/uber/rtwalt/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://manager.uber.radio/static/uploads/station/30a2ff50-ec5b-49c4-926f-57e65fa81c89.png" group-title="Rock The World",Punk Rock
