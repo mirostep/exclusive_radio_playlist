@@ -123,28 +123,25 @@ https://streams.80s80s.de/italodiscomix/mp3-192/streams.80s80s.de/
 #EXTINF:-1 tvg-logo="" group-title="Ostatni",Beatles (Beatles Radio)
 http://www.beatlesradio.com:8000/;
 
-#EXTINF:-1 group-title="Starbox",Rock
+#EXTINF:-1 tvg-logo="https://manager.uber.radio/static/uploads/station/8c4240a3-68b3-4573-ac2f-f18e56fd8c54.png" group-title="Starbox",Rock
 https://drive.uber.radio/uber-app/starboxrock/icecast.audio
 
-#EXTINF:-1 group-title="Starbox",Soft Rock
+#EXTINF:-1 tvg-logo="https://manager.uber.radio/static/uploads/station/62b1cd10-4c21-45e5-947d-dc1237e1e889.png" group-title="Starbox",Soft Rock
 https://drive.uber.radio/uber-app/starboxsoftrock/icecast.audio
 
-#EXTINF:-1 group-title="Starbox",Blues
+#EXTINF:-1 tvg-logo="https://manager.uber.radio/static/uploads/station/440a0685-f51e-4ee6-9c1c-271b7efbeab9.png" group-title="Starbox",Blues
 https://drive.uber.radio/uber-app/starboxblues/icecast.audio
 
-#EXTINF:-1 group-title="Starbox",Country
-https://drive.uber.radio/uber-app/starboxcountry/icecast.audio
-
-#EXTINF:-1 group-title="Starbox",Reggae
+#EXTINF:-1 tvg-logo="https://manager.uber.radio/static/uploads/station/d731f5b0-c732-420b-82c5-d435d5a49775.png" group-title="Starbox",Reggae
 https://drive.uber.radio/uber-app/starboxreggae/icecast.audio
 
-#EXTINF:-1 group-title="Starbox",Easy
+#EXTINF:-1 tvg-logo="https://manager.uber.radio/static/uploads/station/73cf8881-38f7-42e4-a739-a169ac51c83a.png" group-title="Starbox",Easy
 https://drive.uber.radio/uber-app/starboxeasy/icecast.audio
 
-#EXTINF:-1 group-title="Exclusive Special",Disco
+#EXTINF:-1 tvg-logo="https://manager.uber.radio/static/uploads/station/5a83aa9b-e14a-448c-a3de-5b6399ea6e00.png" group-title="Exclusive Special",Disco
 https://streaming.exclusive.radio/er-app/disco/icecast.audio
 
-#EXTINF:-1 https://manager.uber.radio/static/uploads/station/ab1e3581-7740-4276-85c9-17073b5d1f36.png" group-title="Exclusive Special",Rock N Roll
+#EXTINF:-1 tvg-logo="https://manager.uber.radio/static/uploads/station/ab1e3581-7740-4276-85c9-17073b5d1f36.png" group-title="Exclusive Special",Rock N Roll
 https://streaming.exclusive.radio/er-app/rocknrollparty/icecast.audio
 
 #EXTINF:-1 tvg-logo="https://manager.uber.radio/static/uploads/station/87566e50-18d0-4634-aa61-78f240193aa1.png" group-title="Sportify",Hard Rock
